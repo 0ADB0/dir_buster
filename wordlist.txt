@@ -1,0 +1,8 @@
+admin
+login
+test
+images
+uploads
+panel
+robots.txt
+sitemap.xml
